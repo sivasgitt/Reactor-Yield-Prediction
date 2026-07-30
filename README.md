@@ -38,6 +38,63 @@ Develop a Machine Learning Regression model to predict the **overall yield of Pr
 
 ---
 
+
+## 📋 Project Workflow
+
+The project was completed through the following steps:
+
+### 1. Data Understanding
+- Loaded the training and test datasets.
+- Explored dataset dimensions and feature information.
+- Checked for missing values.
+- Generated descriptive statistics.
+
+### 2. Exploratory Data Analysis (EDA)
+- Visualized feature distributions using histograms.
+- Generated correlation heatmaps.
+- Created pairplots to understand feature relationships.
+- Detected outliers using boxplots.
+
+### 3. Feature Engineering
+Created new features from the existing reactor parameters:
+
+- Temperature Difference
+- Residence Time
+- Feed Rate
+- Temperature × Concentration
+- Flow Rate × Temperature
+- Temperature / Flow Rate Ratio
+- Reaction Intensity
+
+These engineered features improved the prediction performance of the model.
+
+### 4. Model Building
+The following regression algorithms were trained and evaluated:
+
+- Linear Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+- XGBoost Regressor
+- Extra Trees Regressor
+
+### 5. Model Evaluation
+Each model was evaluated using:
+
+- Root Mean Squared Error (RMSE)
+- Mean Absolute Error (MAE)
+- R² Score
+
+The Extra Trees Regressor achieved the best overall performance.
+
+### 6. Final Model
+- Trained the final Extra Trees Regressor on the complete training dataset.
+- Generated predictions for the test dataset.
+- Saved the trained model using Joblib.
+- Exported predictions as `submission.csv`.
+
+---
+
+
 ## 📂 Project Structure
 
 ```
@@ -134,6 +191,32 @@ Feature importance visualization:
 
 ![Feature Importance](outputs/feature_importance.png)
 
+---
+## 📦 Requirements
+
+Install the following Python packages before running the project.
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn xgboost joblib notebook
+```
+
+Or install them using:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Python Libraries Used
+
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- scikit-learn
+- xgboost
+- joblib
+- jupyter notebook
+  
 ---
 
 ## 🚀 How to Run
